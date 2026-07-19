@@ -6,3 +6,4 @@ publish/
 *.suo
 *.log
 config.ini
+*.txt
